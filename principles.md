@@ -1,6 +1,6 @@
 # Writing-review principles
 
-Four principles, in order of frequency of violation. The skill SKILL.md reads this file when a review is requested.
+Three principles, in order of frequency of violation. The skill SKILL.md reads this file when a review is requested.
 
 ## P1 — One idea per sentence
 
@@ -23,19 +23,7 @@ Sentences that string together two or more independent claims with "and", ", whi
 - Original: "Three additional services were migrated."
 - Rewrite: "We migrated three more services."
 
-## P3 — Concrete verbs over abstract nouns
-
-Nominalizations (verbs turned into nouns: improvement, deployment, completion, identification, optimization, evaluation) signal P3 violations. Find the buried verb; promote it.
-
-**Examples**
-
-- Original: "We made an improvement to the planning cadence."
-- Rewrite: "We improved the planning cadence."
-
-- Original: "The deployment of the tool was completed last week."
-- Rewrite: "We deployed the tool last week."
-
-## P4 — Cut filler and corporate-speak
+## P3 — Cut filler and corporate-speak
 
 Phrases that sound important but mean nothing. Delete them; the sentence usually still works.
 
